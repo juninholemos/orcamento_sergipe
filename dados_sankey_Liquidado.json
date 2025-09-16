@@ -1,0 +1,1033 @@
+{
+  "labels": [
+    "FUNDEB",
+    "Outras Fontes",
+    "Outras Vinculações Legais",
+    "Outros Recursos não Vinculados",
+    "Recursos Provenientes de Taxas, Contribuições e Preços Públicos",
+    "Recursos Vinculados ao Sistema de Proteção Social dos Militares",
+    "Recursos de Operações de Crédito",
+    "Recursos do SUS provenientes do Governo Federal",
+    "Recursos vinculados ao Fundo de Combate e Erradicação da Pobreza",
+    "Recursos vinculados ao RPPS - Taxa de Administração",
+    "Tesouro",
+    "Transferências da União Referentes ao FEP",
+    "Educação",
+    "Administração",
+    "Agricultura",
+    "Assistência Social",
+    "Cultura",
+    "Desporto e Lazer",
+    "Outras Funções",
+    "Previdência Social",
+    "Saúde",
+    "Segurança Pública",
+    "Transporte"
+  ],
+  "links": [
+    {
+      "source": 0,
+      "target": 12,
+      "value": 875397531.599999,
+      "fonte": "FUNDEB",
+      "funcao": "Educação"
+    },
+    {
+      "source": 1,
+      "target": 13,
+      "value": 11665460.38,
+      "fonte": "Outras Fontes",
+      "funcao": "Administração"
+    },
+    {
+      "source": 1,
+      "target": 14,
+      "value": 11591113.970000003,
+      "fonte": "Outras Fontes",
+      "funcao": "Agricultura"
+    },
+    {
+      "source": 1,
+      "target": 15,
+      "value": 1665026.3800000001,
+      "fonte": "Outras Fontes",
+      "funcao": "Assistência Social"
+    },
+    {
+      "source": 1,
+      "target": 16,
+      "value": 41910092.46,
+      "fonte": "Outras Fontes",
+      "funcao": "Cultura"
+    },
+    {
+      "source": 1,
+      "target": 17,
+      "value": 2782936.9299999997,
+      "fonte": "Outras Fontes",
+      "funcao": "Desporto e Lazer"
+    },
+    {
+      "source": 1,
+      "target": 12,
+      "value": 59003079.269999996,
+      "fonte": "Outras Fontes",
+      "funcao": "Educação"
+    },
+    {
+      "source": 1,
+      "target": 18,
+      "value": 143140980.34999993,
+      "fonte": "Outras Fontes",
+      "funcao": "Outras Funções"
+    },
+    {
+      "source": 1,
+      "target": 19,
+      "value": 673848532.2499999,
+      "fonte": "Outras Fontes",
+      "funcao": "Previdência Social"
+    },
+    {
+      "source": 1,
+      "target": 20,
+      "value": 66770148.23,
+      "fonte": "Outras Fontes",
+      "funcao": "Saúde"
+    },
+    {
+      "source": 1,
+      "target": 21,
+      "value": 19737477.34,
+      "fonte": "Outras Fontes",
+      "funcao": "Segurança Pública"
+    },
+    {
+      "source": 1,
+      "target": 22,
+      "value": 37533717.83,
+      "fonte": "Outras Fontes",
+      "funcao": "Transporte"
+    },
+    {
+      "source": 2,
+      "target": 13,
+      "value": 408026216.4399999,
+      "fonte": "Outras Vinculações Legais",
+      "funcao": "Administração"
+    },
+    {
+      "source": 2,
+      "target": 18,
+      "value": 13337557.55,
+      "fonte": "Outras Vinculações Legais",
+      "funcao": "Outras Funções"
+    },
+    {
+      "source": 2,
+      "target": 22,
+      "value": 41260760.57,
+      "fonte": "Outras Vinculações Legais",
+      "funcao": "Transporte"
+    },
+    {
+      "source": 3,
+      "target": 13,
+      "value": 47822658.01,
+      "fonte": "Outros Recursos não Vinculados",
+      "funcao": "Administração"
+    },
+    {
+      "source": 3,
+      "target": 16,
+      "value": 19996729.2,
+      "fonte": "Outros Recursos não Vinculados",
+      "funcao": "Cultura"
+    },
+    {
+      "source": 3,
+      "target": 18,
+      "value": 13899241.6,
+      "fonte": "Outros Recursos não Vinculados",
+      "funcao": "Outras Funções"
+    },
+    {
+      "source": 3,
+      "target": 21,
+      "value": 2787565.72,
+      "fonte": "Outros Recursos não Vinculados",
+      "funcao": "Segurança Pública"
+    },
+    {
+      "source": 4,
+      "target": 13,
+      "value": 10649129.500000002,
+      "fonte": "Recursos Provenientes de Taxas, Contribuições e Preços Públicos",
+      "funcao": "Administração"
+    },
+    {
+      "source": 4,
+      "target": 14,
+      "value": 6031753.940000002,
+      "fonte": "Recursos Provenientes de Taxas, Contribuições e Preços Públicos",
+      "funcao": "Agricultura"
+    },
+    {
+      "source": 4,
+      "target": 16,
+      "value": 1252592.8900000001,
+      "fonte": "Recursos Provenientes de Taxas, Contribuições e Preços Públicos",
+      "funcao": "Cultura"
+    },
+    {
+      "source": 4,
+      "target": 18,
+      "value": 64291.54000000001,
+      "fonte": "Recursos Provenientes de Taxas, Contribuições e Preços Públicos",
+      "funcao": "Outras Funções"
+    },
+    {
+      "source": 4,
+      "target": 21,
+      "value": 160923795.7199998,
+      "fonte": "Recursos Provenientes de Taxas, Contribuições e Preços Públicos",
+      "funcao": "Segurança Pública"
+    },
+    {
+      "source": 4,
+      "target": 22,
+      "value": 1461245.6400000001,
+      "fonte": "Recursos Provenientes de Taxas, Contribuições e Preços Públicos",
+      "funcao": "Transporte"
+    },
+    {
+      "source": 5,
+      "target": 19,
+      "value": 78451536.78999995,
+      "fonte": "Recursos Vinculados ao Sistema de Proteção Social dos Militares",
+      "funcao": "Previdência Social"
+    },
+    {
+      "source": 6,
+      "target": 13,
+      "value": 13662309.42,
+      "fonte": "Recursos de Operações de Crédito",
+      "funcao": "Administração"
+    },
+    {
+      "source": 6,
+      "target": 17,
+      "value": 2900289.2899999996,
+      "fonte": "Recursos de Operações de Crédito",
+      "funcao": "Desporto e Lazer"
+    },
+    {
+      "source": 6,
+      "target": 18,
+      "value": 489300544.86,
+      "fonte": "Recursos de Operações de Crédito",
+      "funcao": "Outras Funções"
+    },
+    {
+      "source": 6,
+      "target": 22,
+      "value": 110667716.85999998,
+      "fonte": "Recursos de Operações de Crédito",
+      "funcao": "Transporte"
+    },
+    {
+      "source": 7,
+      "target": 20,
+      "value": 478877501.8099997,
+      "fonte": "Recursos do SUS provenientes do Governo Federal",
+      "funcao": "Saúde"
+    },
+    {
+      "source": 8,
+      "target": 15,
+      "value": 84237306.77000003,
+      "fonte": "Recursos vinculados ao Fundo de Combate e Erradicação da Pobreza",
+      "funcao": "Assistência Social"
+    },
+    {
+      "source": 8,
+      "target": 18,
+      "value": 1245165.85,
+      "fonte": "Recursos vinculados ao Fundo de Combate e Erradicação da Pobreza",
+      "funcao": "Outras Funções"
+    },
+    {
+      "source": 9,
+      "target": 19,
+      "value": 7896101.449999999,
+      "fonte": "Recursos vinculados ao RPPS - Taxa de Administração",
+      "funcao": "Previdência Social"
+    },
+    {
+      "source": 10,
+      "target": 13,
+      "value": 662785093.8699992,
+      "fonte": "Tesouro",
+      "funcao": "Administração"
+    },
+    {
+      "source": 10,
+      "target": 14,
+      "value": 120034338.64000006,
+      "fonte": "Tesouro",
+      "funcao": "Agricultura"
+    },
+    {
+      "source": 10,
+      "target": 15,
+      "value": 41130784.270000026,
+      "fonte": "Tesouro",
+      "funcao": "Assistência Social"
+    },
+    {
+      "source": 10,
+      "target": 16,
+      "value": 80258733.6,
+      "fonte": "Tesouro",
+      "funcao": "Cultura"
+    },
+    {
+      "source": 10,
+      "target": 17,
+      "value": 14818245.580000008,
+      "fonte": "Tesouro",
+      "funcao": "Desporto e Lazer"
+    },
+    {
+      "source": 10,
+      "target": 12,
+      "value": 512320885.0000003,
+      "fonte": "Tesouro",
+      "funcao": "Educação"
+    },
+    {
+      "source": 10,
+      "target": 18,
+      "value": 1682357286.9100003,
+      "fonte": "Tesouro",
+      "funcao": "Outras Funções"
+    },
+    {
+      "source": 10,
+      "target": 19,
+      "value": 1308932223.23,
+      "fonte": "Tesouro",
+      "funcao": "Previdência Social"
+    },
+    {
+      "source": 10,
+      "target": 20,
+      "value": 1718891087.6099987,
+      "fonte": "Tesouro",
+      "funcao": "Saúde"
+    },
+    {
+      "source": 10,
+      "target": 21,
+      "value": 1044780688.4599992,
+      "fonte": "Tesouro",
+      "funcao": "Segurança Pública"
+    },
+    {
+      "source": 10,
+      "target": 22,
+      "value": 101285829.71000002,
+      "fonte": "Tesouro",
+      "funcao": "Transporte"
+    },
+    {
+      "source": 11,
+      "target": 18,
+      "value": 15184714.280000001,
+      "fonte": "Transferências da União Referentes ao FEP",
+      "funcao": "Outras Funções"
+    },
+    {
+      "source": 11,
+      "target": 19,
+      "value": 32028601.34,
+      "fonte": "Transferências da União Referentes ao FEP",
+      "funcao": "Previdência Social"
+    },
+    {
+      "source": 11,
+      "target": 22,
+      "value": 17991624.81,
+      "fonte": "Transferências da União Referentes ao FEP",
+      "funcao": "Transporte"
+    }
+  ],
+  "detalhamento": [
+    {
+      "Fonte de recurso": "FUNDEB",
+      "Função Orçamentária": "Educação",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 875397531.599999
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Administração",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 1498401.28
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Administração",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 3860358.6
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Administração",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 6306700.5
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Agricultura",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 3056069.1100000003
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Agricultura",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 8535044.860000001
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Assistência Social",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 1169692.4700000002
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Assistência Social",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 495333.9100000001
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Cultura",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 41910092.46
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Desporto e Lazer",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 887065.99
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Desporto e Lazer",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 1895870.94
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Educação",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 9538632.67
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Educação",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 49464446.6
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Outras Funções",
+      "Grupo de Despesa": "Amortização da Dívida",
+      "Valores": 6101759.29
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Outras Funções",
+      "Grupo de Despesa": "Inversões Financeiras",
+      "Valores": 18885752.25
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Outras Funções",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 3989421.44
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Outras Funções",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 112079352.36999993
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Outras Funções",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 2084695.0
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Previdência Social",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 8125109.25
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Previdência Social",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 665723422.9999999
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Saúde",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 27058434.229999997
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Saúde",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 34029385.69
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Saúde",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 5682328.31
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Segurança Pública",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 8237398.87
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Segurança Pública",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 11474246.169999998
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Segurança Pública",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 25832.3
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Transporte",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 4183731.37
+    },
+    {
+      "Fonte de recurso": "Outras Fontes",
+      "Função Orçamentária": "Transporte",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 33349986.46
+    },
+    {
+      "Fonte de recurso": "Outras Vinculações Legais",
+      "Função Orçamentária": "Administração",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 465133.0
+    },
+    {
+      "Fonte de recurso": "Outras Vinculações Legais",
+      "Função Orçamentária": "Administração",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 396767231.33999985
+    },
+    {
+      "Fonte de recurso": "Outras Vinculações Legais",
+      "Função Orçamentária": "Administração",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 10793852.1
+    },
+    {
+      "Fonte de recurso": "Outras Vinculações Legais",
+      "Função Orçamentária": "Outras Funções",
+      "Grupo de Despesa": "Amortização da Dívida",
+      "Valores": 195723.65999999997
+    },
+    {
+      "Fonte de recurso": "Outras Vinculações Legais",
+      "Função Orçamentária": "Outras Funções",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 5665026.329999999
+    },
+    {
+      "Fonte de recurso": "Outras Vinculações Legais",
+      "Função Orçamentária": "Outras Funções",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 6635230.880000002
+    },
+    {
+      "Fonte de recurso": "Outras Vinculações Legais",
+      "Função Orçamentária": "Outras Funções",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 841576.6799999999
+    },
+    {
+      "Fonte de recurso": "Outras Vinculações Legais",
+      "Função Orçamentária": "Transporte",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 41260760.57
+    },
+    {
+      "Fonte de recurso": "Outros Recursos não Vinculados",
+      "Função Orçamentária": "Administração",
+      "Grupo de Despesa": "Inversões Financeiras",
+      "Valores": 47789904.78
+    },
+    {
+      "Fonte de recurso": "Outros Recursos não Vinculados",
+      "Função Orçamentária": "Administração",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 32753.230000000003
+    },
+    {
+      "Fonte de recurso": "Outros Recursos não Vinculados",
+      "Função Orçamentária": "Cultura",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 19996729.2
+    },
+    {
+      "Fonte de recurso": "Outros Recursos não Vinculados",
+      "Função Orçamentária": "Outras Funções",
+      "Grupo de Despesa": "Amortização da Dívida",
+      "Valores": 13899180.0
+    },
+    {
+      "Fonte de recurso": "Outros Recursos não Vinculados",
+      "Função Orçamentária": "Outras Funções",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 61.6
+    },
+    {
+      "Fonte de recurso": "Outros Recursos não Vinculados",
+      "Função Orçamentária": "Segurança Pública",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 2787565.72
+    },
+    {
+      "Fonte de recurso": "Recursos Provenientes de Taxas, Contribuições e Preços Públicos",
+      "Função Orçamentária": "Administração",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 127061.75
+    },
+    {
+      "Fonte de recurso": "Recursos Provenientes de Taxas, Contribuições e Preços Públicos",
+      "Função Orçamentária": "Administração",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 6599966.480000001
+    },
+    {
+      "Fonte de recurso": "Recursos Provenientes de Taxas, Contribuições e Preços Públicos",
+      "Função Orçamentária": "Administração",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 3922101.27
+    },
+    {
+      "Fonte de recurso": "Recursos Provenientes de Taxas, Contribuições e Preços Públicos",
+      "Função Orçamentária": "Agricultura",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 62756.9
+    },
+    {
+      "Fonte de recurso": "Recursos Provenientes de Taxas, Contribuições e Preços Públicos",
+      "Função Orçamentária": "Agricultura",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 5968997.040000002
+    },
+    {
+      "Fonte de recurso": "Recursos Provenientes de Taxas, Contribuições e Preços Públicos",
+      "Função Orçamentária": "Cultura",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 1252592.8900000001
+    },
+    {
+      "Fonte de recurso": "Recursos Provenientes de Taxas, Contribuições e Preços Públicos",
+      "Função Orçamentária": "Outras Funções",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 64291.54000000001
+    },
+    {
+      "Fonte de recurso": "Recursos Provenientes de Taxas, Contribuições e Preços Públicos",
+      "Função Orçamentária": "Segurança Pública",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 2596311.7199999997
+    },
+    {
+      "Fonte de recurso": "Recursos Provenientes de Taxas, Contribuições e Preços Públicos",
+      "Função Orçamentária": "Segurança Pública",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 143381803.04999977
+    },
+    {
+      "Fonte de recurso": "Recursos Provenientes de Taxas, Contribuições e Preços Públicos",
+      "Função Orçamentária": "Segurança Pública",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 14945680.950000007
+    },
+    {
+      "Fonte de recurso": "Recursos Provenientes de Taxas, Contribuições e Preços Públicos",
+      "Função Orçamentária": "Transporte",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 1461245.6400000001
+    },
+    {
+      "Fonte de recurso": "Recursos Vinculados ao Sistema de Proteção Social dos Militares",
+      "Função Orçamentária": "Previdência Social",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 800166.7100000001
+    },
+    {
+      "Fonte de recurso": "Recursos Vinculados ao Sistema de Proteção Social dos Militares",
+      "Função Orçamentária": "Previdência Social",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 77651370.07999995
+    },
+    {
+      "Fonte de recurso": "Recursos de Operações de Crédito",
+      "Função Orçamentária": "Administração",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 9523712.59
+    },
+    {
+      "Fonte de recurso": "Recursos de Operações de Crédito",
+      "Função Orçamentária": "Administração",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 4138596.83
+    },
+    {
+      "Fonte de recurso": "Recursos de Operações de Crédito",
+      "Função Orçamentária": "Desporto e Lazer",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 2900289.2899999996
+    },
+    {
+      "Fonte de recurso": "Recursos de Operações de Crédito",
+      "Função Orçamentária": "Outras Funções",
+      "Grupo de Despesa": "Amortização da Dívida",
+      "Valores": 471622632.16
+    },
+    {
+      "Fonte de recurso": "Recursos de Operações de Crédito",
+      "Função Orçamentária": "Outras Funções",
+      "Grupo de Despesa": "Inversões Financeiras",
+      "Valores": 1660714.49
+    },
+    {
+      "Fonte de recurso": "Recursos de Operações de Crédito",
+      "Função Orçamentária": "Outras Funções",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 16016712.209999997
+    },
+    {
+      "Fonte de recurso": "Recursos de Operações de Crédito",
+      "Função Orçamentária": "Outras Funções",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 486.0
+    },
+    {
+      "Fonte de recurso": "Recursos de Operações de Crédito",
+      "Função Orçamentária": "Transporte",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 110667716.85999998
+    },
+    {
+      "Fonte de recurso": "Recursos do SUS provenientes do Governo Federal",
+      "Função Orçamentária": "Saúde",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 478877501.8099997
+    },
+    {
+      "Fonte de recurso": "Recursos vinculados ao Fundo de Combate e Erradicação da Pobreza",
+      "Função Orçamentária": "Assistência Social",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 138253.74999999997
+    },
+    {
+      "Fonte de recurso": "Recursos vinculados ao Fundo de Combate e Erradicação da Pobreza",
+      "Função Orçamentária": "Assistência Social",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 83036438.61000003
+    },
+    {
+      "Fonte de recurso": "Recursos vinculados ao Fundo de Combate e Erradicação da Pobreza",
+      "Função Orçamentária": "Assistência Social",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 1062614.4100000001
+    },
+    {
+      "Fonte de recurso": "Recursos vinculados ao Fundo de Combate e Erradicação da Pobreza",
+      "Função Orçamentária": "Outras Funções",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 13200.0
+    },
+    {
+      "Fonte de recurso": "Recursos vinculados ao Fundo de Combate e Erradicação da Pobreza",
+      "Função Orçamentária": "Outras Funções",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 1231965.85
+    },
+    {
+      "Fonte de recurso": "Recursos vinculados ao RPPS - Taxa de Administração",
+      "Função Orçamentária": "Previdência Social",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 20150.0
+    },
+    {
+      "Fonte de recurso": "Recursos vinculados ao RPPS - Taxa de Administração",
+      "Função Orçamentária": "Previdência Social",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 4956989.559999999
+    },
+    {
+      "Fonte de recurso": "Recursos vinculados ao RPPS - Taxa de Administração",
+      "Função Orçamentária": "Previdência Social",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 2918961.89
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Administração",
+      "Grupo de Despesa": "Inversões Financeiras",
+      "Valores": 3400000.0
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Administração",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 2373894.95
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Administração",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 207522388.48000023
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Administração",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 449488810.439999
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Agricultura",
+      "Grupo de Despesa": "Amortização da Dívida",
+      "Valores": 42014.979999999996
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Agricultura",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 4918201.02
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Agricultura",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 26594220.119999994
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Agricultura",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 88479902.52000007
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Assistência Social",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 993154.29
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Assistência Social",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 13051106.460000005
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Assistência Social",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 27086523.520000022
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Cultura",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 448857.12
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Cultura",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 68279439.78999999
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Cultura",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 11530436.690000005
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Desporto e Lazer",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 290748.33999999997
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Desporto e Lazer",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 11708132.020000009
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Desporto e Lazer",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 2819365.219999999
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Educação",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 55312227.230000004
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Educação",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 297286102.6200003
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Educação",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 159722555.15000004
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Outras Funções",
+      "Grupo de Despesa": "Amortização da Dívida",
+      "Valores": 160074525.36000004
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Outras Funções",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 80278474.30000001
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Outras Funções",
+      "Grupo de Despesa": "Juros e Encargos da Dívida",
+      "Valores": 171724860.79
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Outras Funções",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 279454132.8199999
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Outras Funções",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 990825293.6400003
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Previdência Social",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 1308932223.23
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Saúde",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 71095550.23
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Saúde",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 1422670430.3399987
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Saúde",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 225125107.03999996
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Segurança Pública",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 1180040.05
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Segurança Pública",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 131925724.09000008
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Segurança Pública",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 911674924.3199991
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Transporte",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 30779501.28999999
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Transporte",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 53523118.90000002
+    },
+    {
+      "Fonte de recurso": "Tesouro",
+      "Função Orçamentária": "Transporte",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 16983209.52000001
+    },
+    {
+      "Fonte de recurso": "Transferências da União Referentes ao FEP",
+      "Função Orçamentária": "Outras Funções",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 15184714.280000001
+    },
+    {
+      "Fonte de recurso": "Transferências da União Referentes ao FEP",
+      "Função Orçamentária": "Previdência Social",
+      "Grupo de Despesa": "Pessoal e Encargos Sociais",
+      "Valores": 32028601.34
+    },
+    {
+      "Fonte de recurso": "Transferências da União Referentes ao FEP",
+      "Função Orçamentária": "Transporte",
+      "Grupo de Despesa": "Investimentos",
+      "Valores": 4638441.68
+    },
+    {
+      "Fonte de recurso": "Transferências da União Referentes ao FEP",
+      "Função Orçamentária": "Transporte",
+      "Grupo de Despesa": "Outras Despesas Correntes",
+      "Valores": 13353183.129999999
+    }
+  ]
+}

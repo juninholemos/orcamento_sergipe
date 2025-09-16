@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Gráfico Sankey Interativo</title>
+  <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    #container { display: flex; }
+    #sankey { width: 70%; height: 1000px; }
+    #tabela { width: 30%; padding-left: 20px; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #ccc; padding: 5px; text-align: left; }
+  </style>
+</head>
+<body>
+  <h2>Gráfico Sankey Interativo</h2>
+  <label for="dotacao">Selecione a Dotação:</label>
+  <select id="dotacao" onchange="carregarDados()">
+    <option value="Inicial">Inicial</option>
+    <option value="Atualizada">Atualizada</option>
+    <option value="Liquidado">Liquidado</option>
+  </select>
+
+  <div id="container">
+    <div id="sankey"></div>
+    <div id="tabela">
+      <h3>Detalhamento por Grupo de Despesa</h3>
+      <table id="detalhes">
+        <thead>
+          <tr><th>Grupo de Despesa</th><th>Valor</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    let dados = {};
+
+    async function carregarDados() {
+      const tipo = document.getElementById("dotacao").value;
+      const response = await fetch(`dados_sankey_${tipo}.json`);
+      dados = await response.json();
+      desenharSankey();
+    }
+
+    function desenharSankey() {
+      const labels = dados.labels;
+      const links = dados.links;
+
+      const source = links.map(l => l.source);
+      const target = links.map(l => l.target);
+      const value = links.map(l => l.value);
+
+      const colors = links.map((_, i) => `rgba(${(i*47)%255}, ${(i*67)%255}, ${(i*89)%255}, 0.6)`);
+
+      const fig = {
+        type: "sankey",
+        orientation: "h",
+        node: {
+          pad: 80,
+          thickness: 40,
+          line: { color: "black", width: 0.5 },
+          label: labels,
+          color: "#a0a0a0"
+        },
+        link: {
+          source: source,
+          target: target,
+          value: value,
+          color: colors,
+          customdata: links.map(l => `${l.fonte}|${l.funcao}`),
+          hovertemplate: '%{customdata}<br>Valor: %{value}<extra></extra>'
+        }
+      };
+
+      const layout = {
+        height: 1000,
+        font: { size: 16 }
+      };
+
+      Plotly.newPlot('sankey', [fig], layout);
+
+      document.getElementById('sankey').on('plotly_click', function(data) {
+        const info = data.points[0].customdata.split('|');
+        const fonte = info[0];
+        const funcao = info[1];
+
+        const detalhes = dados.detalhamento.filter(d => d['Fonte de recurso'] === fonte && d['Função Orçamentária'] === funcao);
+
+        const tbody = document.querySelector("#detalhes tbody");
+        tbody.innerHTML = "";
+        detalhes.forEach(d => {
+          const row = `<tr><td>${d['Grupo de Despesa']}</td><td>${d['Valores'].toLocaleString('pt-BR', {style: 'currency', currency: 'BRL'})}</td></tr>`;
+          tbody.innerHTML += row;
+        });
+      });
+    }
+
+    carregarDados();
+  </script>
+</body>
+</html>
